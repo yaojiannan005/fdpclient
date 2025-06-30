@@ -75,7 +75,7 @@ dependencies {
     }
 
     implementation("com.github.UnlegitMC:Astar3d:bec2291cf2")
-    implementation 'com.jhlabs:filters:2.0.235'
+    implementation 'com.jhlabs:filters:2.0.235-1'
 
     implementation("org.knowm.xchart:xchart:3.8.8")
 
